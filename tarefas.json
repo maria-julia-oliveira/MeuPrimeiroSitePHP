@@ -1,0 +1,19 @@
+{
+  "nome":"Maria Julia de Oliveira",
+  "idade": 17,
+  "naturalidade":"Cascavel",
+  "nacionalidade":"Brasil",
+},
+{
+  "nome":"Elena Maria Rosa da Silva",
+    "idade": 48,
+    "naturalidade":"Paraguai",
+    "nacionalidade":"Brasil",
+    "idade_filhos":[17, 27, 29],
+  "info_filhos:"{
+    "nomes": ["Jhennifer Amanda Bergamin", "Jhonnathan Henryque de Oliveira", "Maria Julia de Oliveira"]
+  }
+},
+{
+  "nome":"Aldivo José Mendes de Oliveira",
+}
